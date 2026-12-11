@@ -141,6 +141,13 @@
   .about-text h2{font-size:clamp(1.8rem,3.6vw,2.6rem);color:var(--navy-800);margin:.5rem 0 1.1rem;line-height:1.2}
   .about-text p{color:var(--text-soft);margin-bottom:1rem}
   .about-list{list-style:none;margin:1.4rem 0 2rem;display:grid;gap:.8rem}
+  .about-tagline{font-family:'Playfair Display',serif;font-style:italic;color:var(--brown-600);font-size:1.08rem;margin-bottom:1.1rem}
+  .about-pride{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.2rem 0 1.4rem}
+  .about-pride span{background:linear-gradient(135deg,rgba(201,162,39,.16),rgba(201,162,39,.05));border:1px solid rgba(201,162,39,.45);border-radius:12px;padding:.65rem 1rem;font-weight:600;color:var(--navy-800);font-size:.92rem}
+  .about-mission{background:linear-gradient(140deg,var(--navy-800),var(--navy-900));color:var(--cream);padding:1.25rem 1.35rem;border-radius:16px;border-left:4px solid var(--gold-500);font-size:1rem;margin:1.4rem 0}
+  .about-mission b{color:var(--gold-300);letter-spacing:.08em}
+  .about-sign{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy-800);margin-bottom:0}
+  .about-sign small{display:block;font-family:'Inter',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-soft);margin-top:.25rem}
   .about-list li{display:flex;gap:.8rem;align-items:flex-start;font-weight:500;color:var(--navy-800)}
   .about-list svg{width:20px;height:20px;color:var(--gold-500);flex-shrink:0;margin-top:3px}
   .cred-row{display:flex;gap:.8rem;flex-wrap:wrap}
@@ -311,6 +318,7 @@
 
   /* ===== gestao de imoveis / instagram ===== */
   .manage-bar{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+  .pending-badge{display:inline-flex;align-items:center;gap:.45rem;background:#fdf3d8;border:1px solid rgba(201,162,39,.45);color:#5a4a20;font-size:.82rem;font-weight:600;padding:.45rem .9rem;border-radius:999px}
   .manage-hint{font-size:.8rem;color:var(--text-soft);max-width:430px}
   .manage-card{max-width:760px;margin:0 auto 2.8rem}
   .empty-state{display:flex;flex-direction:column;align-items:center;gap:.5rem;text-align:center;padding:64px 24px;background:var(--white);border:2px dashed #d8cbb2;border-radius:var(--radius);color:var(--text-soft)}
@@ -588,21 +596,21 @@
         <div class="exp-chip"><b>CRECI-CE</b><span>29262 · ativo</span></div>
       </div>
       <div class="about-text reveal">
-        <span class="eyebrow">Quem vai te acompanhar</span>
-        <h2>Muito prazer, eu sou o <span class="gold-text">Douglas</span> — e seu financiamento é o meu trabalho.</h2>
-        <p>🏡 Ajudo famílias de <b>Fortaleza e região metropolitana</b> a conquistar o imóvel próprio com financiamento habitacional: <b>MCMV, médio e alto padrão</b>, com entrada facilitada e aprovação guiada do início ao fim. Sei que um imóvel é muito mais do que um contrato — é onde sua família vai crescer, é a realização de anos de esforço.</p>
-        <p style="font-style:italic;font-weight:500;color:var(--brown-600)">“Disciplina, foco e grandes resultados.” 🏆</p>
-        <ul class="about-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Análise de crédito personalizada: simulo seu financiamento e encontro a faixa ideal para o seu perfil</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Entrada facilitada: apresento as opções que cabem no seu bolso hoje</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Análise completa de documentação e concorrência antes de toda proposta</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Suporte pós-venda: da aprovação à mudança, continuo à disposição</li>
-        </ul>
-        <div class="cred-row">
-          <span class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>CRECI-CE 29262</span>
-          <span class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Fortaleza e região metropolitana</span>
-          <span class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>MCMV · Médio · Alto padrão</span>
+        <span class="eyebrow">Apresentação</span>
+        <h2>Quem é <span class="gold-text">Douglas Lima?</span></h2>
+        <p class="about-tagline">Resultados que inspiram. Histórias que transformam. Sonhos que se realizam.</p>
+        <p>Sou Douglas Lima, corretor de imóveis e consultor imobiliário da <b>Conceito Imobiliária</b>.</p>
+        <div class="about-pride">
+          <span>🏆 Corretor campeão — <b>Top 01 Brasil</b></span>
+          <span>💰 Mais de <b>R$ 7 milhões</b> em imóveis vendidos</span>
         </div>
+        <p>Minha trajetória no mercado imobiliário é marcada por dedicação, resultados e pelo compromisso de transformar sonhos em realidade.</p>
+        <p>Sou apaixonado por conectar pessoas a oportunidades e ajudar famílias a conquistarem o sonho da casa própria, especialmente por meio do programa <b>Minha Casa, Minha Vida</b>.</p>
+        <p>Acredito que comprar um imóvel vai muito além de adquirir uma propriedade. É conquistar independência, segurança, estabilidade e construir um futuro melhor.</p>
+        <p>Meu compromisso é oferecer um atendimento transparente, humanizado e de qualidade, acompanhando cada cliente em todas as etapas dessa conquista.</p>
+        <p>Tenho Deus como base, os sonhos como combustível e os resultados como consequência de muito trabalho e dedicação.</p>
+        <p class="about-mission"><b>MINHA MISSÃO É SIMPLES:</b><br>Não vender apenas imóveis, mas participar de histórias e transformar vidas através de grandes conquistas.</p>
+        <p class="about-sign">Douglas Lima<small>Corretor de Imóveis | Consultor Imobiliário</small></p>
       </div>
     </div>
   </div>
@@ -640,6 +648,8 @@ Economia / MCMV
     <div class="manage-bar" id="manageBar" hidden>
       <button class="btn btn-gold" id="toggleManage" type="button">＋ Adicionar imóvel</button>
       <button class="btn btn-navy" id="adminExit" type="button" style="padding:.6rem 1.2rem">🔒 Sair do painel</button>
+      <span class="pending-badge" id="pendingBadge" hidden></span>
+      <button class="btn btn-gold" id="publishNowBtn" type="button" hidden>🚀 Publicar agora</button>
       <span class="manage-hint">Painel do corretor — salve o imóvel e publique para todo mundo com 1 clique no GitHub. Grátis, sem token, sem copiar código.</span>
     </div>
     <div class="form-card manage-card" id="manageCard" hidden>
@@ -1377,8 +1387,18 @@ Economia / MCMV
   const PROPS_CMS = []; // fallback manual (linhas coladas)
   // >>> COLE AQUI AS LINHAS GERADAS PELO PAINEL — ex.: PROPS_CMS.push({"title":"..."}); <<<
   let POSTS = [];        // imóveis publicados (imoveis.json no repositório)
-  let _pendingAdds = []; // publicados há menos de ~1 min (aguardando o build do Pages)
-  let _deletedIds = [];  // apagados há menos de ~1 min (aguardando o build do Pages)
+  // Alterações ainda não publicadas ficam no localStorage: sobrevivem ao F5 e à reabertura
+  // do navegador até que o dono confirme o Commit no GitHub. Depois disso são limpas.
+  function _lsGet(k, fb){ try{ const v = JSON.parse(localStorage.getItem(k)); return Array.isArray(v) ? v : fb; }catch(e){ return fb; } }
+  function _lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } }
+  let _pendingAdds = _lsGet("douglas_pending", []); // salvos há menos de ~1 min (aguardando o Commit)
+  let _deletedIds  = _lsGet("douglas_deleted", []); // apagados e ainda não publicados no GitHub
+  function _savePending(){
+    if(_lsSet("douglas_pending", _pendingAdds)) return;
+    // cota cheia? guarda versão leve (sem fotos base64) para não perder o registro
+    try{ localStorage.setItem("douglas_pending", JSON.stringify(_pendingAdds.map(p => ({ ...p, photos: [], cover: null })))); }catch(e){}
+  }
+  function _saveDeleted(){ _lsSet("douglas_deleted", _deletedIds); }
   let _mediaFiles = [];  // [{file, isVideo, url}] do formulário
   let _coverIdx = -1;    // índice da foto de capa
   const CAT_LABEL = {economia:"Economia", medio:"Médio Padrão", alto:"Alto Padrão", investimento:"Investimento"};
@@ -1495,7 +1515,13 @@ Economia / MCMV
             if(d.some(y => y.id === x.id)) return false;
             POSTS.push(x); return true;
           });
+          // limpeza: apagados que o Commit já removeu do repositório saem da lista local
+          const before = _deletedIds.length;
+          _deletedIds = _deletedIds.filter(id => d.some(y => y.id === id));
+          if(_deletedIds.length !== before) _saveDeleted();
+          _savePending();
           renderProps();
+          updatePendingBadge();
         }
       }
     }catch(e){}
@@ -1625,13 +1651,34 @@ Economia / MCMV
 
   async function deletePost(id){
     if(!id) return;
-    if(!confirm("🗑 Apagar esta publicação do site?")) return;
-    _deletedIds.push(id);
+    if(!confirm("🗑 Apagar esta publicação do site?\nEle fica oculto neste navegador (mesmo com F5), mas só sai do ar para todo mundo depois do Commit no GitHub.")) return;
+    if(!_deletedIds.includes(id)) _deletedIds.push(id);
+    _pendingAdds = _pendingAdds.filter(x => x.id !== id);
     POSTS = POSTS.filter(x => (x.id||"") !== id);
+    _saveDeleted();
+    _savePending();
     _lastJson = "";
     renderProps();
-    showPublish("🗑 <b>Imóvel removido daqui.</b>", "🗑 Abrir GitHub para remover para todo mundo", "O GitHub vai abrir com a lista já <b>sem este imóvel</b> — cole/substitua o conteúdo e clique em <b>Commit changes</b>. Ele sai do ar em ~1 minuto.");
+    updatePendingBadge();
+    showPublish("🗑 <b>Imóvel removido daqui.</b>", "🗑 Abrir GitHub para remover para todo mundo", "O GitHub vai abrir com a lista já <b>sem este imóvel</b> — no editor, aperte <b>Ctrl+A</b> e depois <b>Ctrl+V</b> para substituir tudo, e clique em <b>Commit changes</b>. Ele sai do ar em ~1 minuto.<br><small>⚠️ Enquanto o Commit não for feito, <b>outros visitantes ainda veem este imóvel</b> — mas aqui ele continua oculto mesmo dando F5.</small>");
   }
+
+  function updatePendingBadge(){
+    const badge = document.getElementById("pendingBadge");
+    const btn = document.getElementById("publishNowBtn");
+    if(!badge || !btn) return;
+    const parts = [];
+    if(_pendingAdds.length) parts.push(_pendingAdds.length + " imóvel(is) para publicar");
+    if(_deletedIds.length) parts.push(_deletedIds.length + " para remover do ar");
+    const n = _pendingAdds.length + _deletedIds.length;
+    badge.hidden = n === 0;
+    btn.hidden = n === 0;
+    badge.textContent = n ? "🔄 " + parts.join(" · ") + " — ainda não está no ar para todos" : "";
+  }
+
+  document.getElementById("publishNowBtn").addEventListener("click", function(){
+    document.getElementById("openGithubBtn").click();
+  });
 
   document.getElementById("propForm").addEventListener("submit", async function(e){
     e.preventDefault();
@@ -1678,8 +1725,10 @@ Economia / MCMV
       btn.textContent = "⏳ Salvando...";
       POSTS.push(item);
       _pendingAdds.push(item);
+      _savePending();
       _lastJson = "";
       renderProps();
+      updatePendingBadge();
       resetMediaForm();
       this.reset();
       updateCatFields();
@@ -1717,6 +1766,7 @@ Economia / MCMV
   window.addEventListener("hashchange", checkAdminHash);
   checkAdminHash();
   applyAdmin();
+  updatePendingBadge();
   loadPosts().then(renderProps);
   // Visitantes recebem imóveis novos automaticamente (sem atualizar a página)
   setInterval(() => { if(!document.hidden) loadPosts(); }, 90000);
